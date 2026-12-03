@@ -57,12 +57,12 @@
     ]
   },
   "project": {
-    "supporters": 323,
-    "days_left": 388,
+    "supporters": 324,
+    "days_left": 387,
     "creator": "ZEBRASARECOOL",
-    "source": "AI",
+    "source": "page data",
     "next_goal": 500,
-    "updated_at": "2026-12-02T17:32:04+00:00"
+    "updated_at": "2026-12-03T19:39:23+00:00"
   },
   "strategy": {
     "channels": [
@@ -508,6 +508,10 @@
         {
           "t": "2026-12-02T17:32:04+00:00",
           "v": 323.0
+        },
+        {
+          "t": "2026-12-03T19:39:23+00:00",
+          "v": 324.0
         }
       ],
       "fired": [
@@ -524,7 +528,7 @@
           "silent": false
         }
       ],
-      "last_checked": "2026-12-02T17:30:42+00:00",
+      "last_checked": "2026-12-03T19:35:19+00:00",
       "last_error": null
     },
     {
@@ -896,13 +900,17 @@
         {
           "t": "2026-12-02T17:32:04+00:00",
           "v": 388.0
+        },
+        {
+          "t": "2026-12-03T19:39:23+00:00",
+          "v": 387.0
         }
       ],
       "fired": [],
-      "last_checked": "2026-12-02T17:32:04+00:00",
+      "last_checked": "2026-12-03T19:39:23+00:00",
       "last_error": null
     }
   ],
   "unsupported": [],
-  "updated_at": "2026-12-02T17:32:04+00:00"
+  "updated_at": "2026-12-03T19:39:23+00:00"
 }
