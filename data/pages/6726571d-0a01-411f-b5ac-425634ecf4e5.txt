@@ -1,10 +1,10 @@
 # Snapshot of https://ideas.lego.com/product-ideas/6726571d-0a01-411f-b5ac-425634ecf4e5
-read at 2026-12-17T00:14:56+00:00
+read at 2026-12-17T06:09:21+00:00
 
 title: The Golden Gate Bridge | LEGO® Ideas
 description: This is the Golden Gate Bridge - an iconic landmark in the sunny state of California. This model, almost 4000 pieces, is my LEGO representation of such an amazi…
 
-stats used: {'supporters': 360, 'days_left': 373, 'creator': 'ZEBRASARECOOL', 'source': 'AI', 'next_goal': 500, 'updated_at': '2026-12-16T18:02:51+00:00'}
+stats used: {'supporters': 361, 'days_left': 373, 'creator': 'ZEBRASARECOOL', 'source': 'page data', 'next_goal': 500, 'updated_at': '2026-12-17T00:14:56+00:00'}
 
 ## images
 https://ideascdn.lego.com/media/generate/lego_ci/2c024d6c-0327-446e-a47d-b02066e99583/original:0:0/webp
@@ -48,10 +48,10 @@ https://ideas.lego.com/build/images/blank-aev7vQVR.png
 "hasSupported":false,"images":[{"url":"https://ideascdn.lego.com/media/generate/lego_ci/2c024d6c-0327-446e-a47d-b02066e9
 "isCreator":false,"isDraft":false,"isFeatured":false,"isGatheringSupport":true,"isSaved":false,"officialCommentsCount":1
 "isGatheringSupport":true,"isSaved":false,"officialCommentsCount":1,"publishedAt":"2026-10-26T11:27:05.445219Z","shareUr
-"supportCount":360,"supportEndingAt":"2027-12-25T11:27:05.445219Z","supporterMessage":"Thank you for supporting the Gold
+"supportCount":361,"supportEndingAt":"2027-12-25T11:27:05.445219Z","supporterMessage":"Thank you for supporting the Gold
 "supportEndingAt":"2027-12-25T11:27:05.445219Z","supporterMessage":"Thank you for supporting the Golden Gate Bridge! Be 
 "supporterMessage":"Thank you for supporting the Golden Gate Bridge! Be sure to tell your friends to support too.","tags
-"supportInlineEnabled":true,"_sentryTraceData":"07cdc22255753ef5f05c73458ddba451-1d90287845a75bc7-1","_sentryBaggage":"s
+"supportInlineEnabled":true,"_sentryTraceData":"1560d31b0b07d9df703daedc1c06dcce-f8f42ea16227d073-1","_sentryBaggage":"s
 
 ## visible text (first 20,000 characters)
 The Golden Gate Bridge | LEGO® Ideas
@@ -78,8 +78,8 @@ Support
 3
 6
 6
-0
-0
+1
+1
 supporters
 See timeline
 373
@@ -104,8 +104,8 @@ Support
 3
 6
 6
-0
-0
+1
+1
 supporters
 See timeline
 373
@@ -154,6 +154,11 @@ We ask fans to sign in because it’s safer and creates a better experience for 
 Create a LEGO Account
 Sign in
 Related product ideas
+WizardHonorableNoodle240
+Golden Gate Bridge (San Francisco)
+280
+32
+306 days
 Dark Lord of Bricks
 Lego Prague Through the Seasons
 875
@@ -163,15 +168,11 @@ brickclub
 Sydney Harbour Bridge
 205
 25
-371 days
-Microcity_Builder
-Calgary Skyline
-254
-31
-335 days
-WizardHonorableNoodle240
-Golden Gate Bridge (San Francisco)
-280
-32
-307 days
+370 days
+1K Supporters
+ViscountAgreeableKrait24
+Stari Most - Mostar, BiH
+1,296
+52
+517 days
 Notifications
