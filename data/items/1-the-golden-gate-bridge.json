@@ -44,25 +44,26 @@
     ],
     "link": "https://ideas.lego.com/product-ideas/6726571d-0a01-411f-b5ac-425634ecf4e5",
     "images": [
-      "https://ideascdn.lego.com/media/generate/lego_ci/2c024d6c-0327-446e-a47d-b02066e99583/original:0:0/webp",
-      "https://ideascdn.lego.com/media/generate/lego_ci/2fea4081-6e1a-4ab2-9f2a-d73c9b5cf9c8/original:0:0/webp",
-      "https://ideascdn.lego.com/media/generate/lego_ci/feec9f7b-5f72-4cd2-96b1-cc7a5d132d76/original:0:0/webp",
-      "https://ideascdn.lego.com/media/generate/lego_ci/b860e767-58cf-4ae1-8e8e-2ff79aeff0b2/original:0:0/webp",
-      "https://ideascdn.lego.com/media/generate/lego_ci/8b6ea5fb-7fa8-4cf4-a852-7d6007648fca/original:0:0/webp",
-      "https://ideascdn.lego.com/media/generate/lego_ci/bd9cc74b-1a44-4c72-b61f-88c6881cd29e/original:0:0/webp",
-      "https://ideascdn.lego.com/media/generate/lego_ci/b8cae56e-5f88-4099-a272-f73e36735c34/original:0:0/webp",
-      "https://ideascdn.lego.com/media/generate/lego_ci/e000683b-4111-4a06-92ba-fe96a6131c1f/original:0:0/webp",
-      "https://ideascdn.lego.com/media/generate/lego_ci/b823fcd2-b45c-4abf-a93a-051b12ebcbe1/original:0:0/webp",
-      "https://ideascdn.lego.com/media/generate/lego_ci/06adc1ae-3dc3-4194-942d-8710b276518e/original:0:0/webp"
+      "https://ideascdn.lego.com/media/generate/lego_ci/cb2202fe-9c7e-4a98-812e-8dd5ddcdd590/original:0:0/webp",
+      "https://ideascdn.lego.com/media/generate/lego_ci/091c47c2-be15-42c2-8964-bf32dba0211a/original:0:0/webp",
+      "https://ideascdn.lego.com/media/generate/lego_ci/ed9c9bf5-f238-4b32-abb9-e0143a1ec700/original:0:0/webp",
+      "https://ideascdn.lego.com/media/generate/lego_ci/012f39b6-920b-4785-bd4d-03da1b411132/original:0:0/webp",
+      "https://ideascdn.lego.com/media/generate/lego_ci/be090759-951d-44a8-aa5e-170aa3d59887/original:0:0/webp",
+      "https://ideascdn.lego.com/media/generate/lego_ci/c2461c65-4025-4b30-bf6d-c05b6d4d267e/original:0:0/webp",
+      "https://ideascdn.lego.com/media/generate/lego_ci/834d5875-0f0b-467e-a0b1-bb42a3d7ffc1/original:0:0/webp",
+      "https://ideascdn.lego.com/media/generate/lego_ci/f82f48d1-d0ef-45db-8eb0-9ca686f8e2e6/original:0:0/webp",
+      "https://ideascdn.lego.com/media/generate/lego_ci/66b537e4-ea65-48ba-bbca-aad880e69aa6/original:0:0/webp",
+      "https://ideascdn.lego.com/media/generate/lego_ci/7e00bce8-100a-4a89-9fcd-0046ad6a7d28/original:0:0/webp",
+      "https://ideascdn.lego.com/media/generate/lego_ci/60ce0972-7a4b-4dad-a690-60c61469626d/original:0:0/webp"
     ]
   },
   "project": {
     "supporters": 361,
     "days_left": 373,
     "creator": "ZEBRASARECOOL",
-    "source": "page data",
+    "source": "AI",
     "next_goal": 500,
-    "updated_at": "2026-12-17T06:09:21+00:00"
+    "updated_at": "2026-12-17T13:19:17+00:00"
   },
   "strategy": {
     "channels": [
@@ -620,6 +621,10 @@
         {
           "t": "2026-12-17T06:09:21+00:00",
           "v": 361.0
+        },
+        {
+          "t": "2026-12-17T13:19:17+00:00",
+          "v": 361.0
         }
       ],
       "fired": [
@@ -636,7 +641,7 @@
           "silent": false
         }
       ],
-      "last_checked": "2026-12-17T06:05:45+00:00",
+      "last_checked": "2026-12-17T13:18:42+00:00",
       "last_error": null
     },
     {
@@ -1120,13 +1125,17 @@
         {
           "t": "2026-12-17T06:09:21+00:00",
           "v": 373.0
+        },
+        {
+          "t": "2026-12-17T13:19:17+00:00",
+          "v": 373.0
         }
       ],
       "fired": [],
-      "last_checked": "2026-12-17T06:09:21+00:00",
+      "last_checked": "2026-12-17T13:19:17+00:00",
       "last_error": null
     }
   ],
   "unsupported": [],
-  "updated_at": "2026-12-17T06:09:21+00:00"
+  "updated_at": "2026-12-17T13:19:17+00:00"
 }
