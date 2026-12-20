@@ -1,10 +1,10 @@
 # Snapshot of https://ideas.lego.com/product-ideas/6726571d-0a01-411f-b5ac-425634ecf4e5
-read at 2026-12-20T06:31:06+00:00
+read at 2026-12-20T13:29:53+00:00
 
 title: The Golden Gate Bridge | LEGO® Ideas
 description: This is the Golden Gate Bridge - an iconic landmark in the sunny state of California. This model, almost 4000 pieces, is my LEGO representation of such an amazi…
 
-stats used: {'supporters': 368, 'days_left': 370, 'creator': 'ZEBRASARECOOL', 'source': 'AI', 'next_goal': 500, 'updated_at': '2026-12-19T22:15:51+00:00'}
+stats used: {'supporters': 368, 'days_left': 370, 'creator': 'ZEBRASARECOOL', 'source': 'AI', 'next_goal': 500, 'updated_at': '2026-12-20T06:31:06+00:00'}
 
 ## images
 https://ideascdn.lego.com/media/generate/lego_ci/cb2202fe-9c7e-4a98-812e-8dd5ddcdd590/original:0:0/webp
@@ -51,7 +51,7 @@ https://ideas.lego.com/build/images/blank-aev7vQVR.png
 "supportCount":368,"supportEndingAt":"2027-12-25T11:27:05.445219Z","supporterMessage":"Thank you for supporting the Gold
 "supportEndingAt":"2027-12-25T11:27:05.445219Z","supporterMessage":"Thank you for supporting the Golden Gate Bridge! Be 
 "supporterMessage":"Thank you for supporting the Golden Gate Bridge! Be sure to tell your friends to support too.","tags
-"supportInlineEnabled":true,"_sentryTraceData":"064eabf29f7a541c844f123a12c31a13-0e88b2416dbacd28-1","_sentryBaggage":"s
+"supportInlineEnabled":true,"_sentryTraceData":"a29bb616192cb80e46081bfbe6293972-abece744e899c4d2-1","_sentryBaggage":"s
 
 ## visible text (first 20,000 characters)
 The Golden Gate Bridge | LEGO® Ideas
@@ -174,7 +174,7 @@ Golden Gate Bridge (San Francisco)
 303 days
 Dark Lord of Bricks
 Lego Prague Through the Seasons
-880
+881
 35
 309 days
 brickclub
@@ -182,9 +182,9 @@ Sydney Harbour Bridge
 205
 25
 367 days
-PiuPiu_u
-The London Taxi
-567
-36
-386 days
+Brikka11
+Giulietta's House
+312
+31
+379 days
 Notifications
