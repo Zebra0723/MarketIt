@@ -1,10 +1,10 @@
 # Snapshot of https://ideas.lego.com/product-ideas/6726571d-0a01-411f-b5ac-425634ecf4e5
-read at 2026-12-27T17:28:13+00:00
+read at 2026-12-28T02:54:17+00:00
 
 title: The Golden Gate Bridge | LEGO® Ideas
 description: This is the Golden Gate Bridge - an iconic landmark in the sunny state of California. This model, almost 4000 pieces, is my LEGO representation of such an amazi…
 
-stats used: {'supporters': 377, 'days_left': 363, 'creator': 'ZEBRASARECOOL', 'source': 'AI', 'next_goal': 500, 'updated_at': '2026-12-27T10:28:37+00:00'}
+stats used: {'supporters': 377, 'days_left': 362, 'creator': 'ZEBRASARECOOL', 'source': 'AI', 'next_goal': 500, 'updated_at': '2026-12-27T17:28:13+00:00'}
 
 ## images
 https://ideascdn.lego.com/media/generate/lego_ci/cb2202fe-9c7e-4a98-812e-8dd5ddcdd590/original:0:0/webp
@@ -51,7 +51,7 @@ https://ideas.lego.com/build/images/blank-aev7vQVR.png
 "supportCount":377,"supportEndingAt":"2027-12-25T11:27:05.445219Z","supporterMessage":"Thank you for supporting the Gold
 "supportEndingAt":"2027-12-25T11:27:05.445219Z","supporterMessage":"Thank you for supporting the Golden Gate Bridge! Be 
 "supporterMessage":"Thank you for supporting the Golden Gate Bridge! Be sure to tell your friends to support too.","tags
-"supportInlineEnabled":true,"_sentryTraceData":"4fb5c4f7ac0e40d2dce6487e5c111a59-8adbc52c9177eba7-1","_sentryBaggage":"s
+"supportInlineEnabled":true,"_sentryTraceData":"2b7ddd4172523f25bd788bc873957579-a9406397dc93d3e2-1","_sentryBaggage":"s
 
 ## visible text (first 20,000 characters)
 The Golden Gate Bridge | LEGO® Ideas
@@ -82,7 +82,7 @@ Support
 7
 supporters
 See timeline
-363
+362
 days left to get 1K supporters
 Creator
 :
@@ -108,7 +108,7 @@ Support
 7
 supporters
 See timeline
-363
+362
 days left to get 1K supporters
 Creator
 :
@@ -171,12 +171,12 @@ WizardHonorableNoodle240
 Golden Gate Bridge (San Francisco)
 287
 33
-296 days
+295 days
 COOPER M LL
 Reggie's Golden Gate Bridge.
-65
+69
 18
-56 days
+55 days
 Dark Lord of Bricks
 Lego Prague Through the Seasons
 889
@@ -186,5 +186,5 @@ brickclub
 Sydney Harbour Bridge
 207
 26
-360 days
+359 days
 Notifications
