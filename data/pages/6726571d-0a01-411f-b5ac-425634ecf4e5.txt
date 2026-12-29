@@ -1,10 +1,10 @@
 # Snapshot of https://ideas.lego.com/product-ideas/6726571d-0a01-411f-b5ac-425634ecf4e5
-read at 2026-12-28T22:37:35+00:00
+read at 2026-12-29T04:42:35+00:00
 
 title: The Golden Gate Bridge | LEGO® Ideas
 description: This is the Golden Gate Bridge - an iconic landmark in the sunny state of California. This model, almost 4000 pieces, is my LEGO representation of such an amazi…
 
-stats used: {'supporters': 379, 'days_left': 362, 'creator': 'ZEBRASARECOOL', 'source': 'page data', 'next_goal': 500, 'updated_at': '2026-12-28T11:47:24+00:00'}
+stats used: {'supporters': 379, 'days_left': 361, 'creator': 'ZEBRASARECOOL', 'source': 'AI', 'next_goal': 500, 'updated_at': '2026-12-28T22:37:35+00:00'}
 
 ## images
 https://ideascdn.lego.com/media/generate/lego_ci/cb2202fe-9c7e-4a98-812e-8dd5ddcdd590/original:0:0/webp
@@ -51,7 +51,7 @@ https://ideas.lego.com/build/images/blank-aev7vQVR.png
 "supportCount":379,"supportEndingAt":"2027-12-25T11:27:05.445219Z","supporterMessage":"Thank you for supporting the Gold
 "supportEndingAt":"2027-12-25T11:27:05.445219Z","supporterMessage":"Thank you for supporting the Golden Gate Bridge! Be 
 "supporterMessage":"Thank you for supporting the Golden Gate Bridge! Be sure to tell your friends to support too.","tags
-"supportInlineEnabled":true,"_sentryTraceData":"d3c4b0c105fd375897eb18838a9a5e31-11a50048a72a33a7-1","_sentryBaggage":"s
+"supportInlineEnabled":true,"_sentryTraceData":"3c4565cfc7b5128a3c60d58fecbf102e-361e5176bf3600be-1","_sentryBaggage":"s
 
 ## visible text (first 20,000 characters)
 The Golden Gate Bridge | LEGO® Ideas
@@ -82,7 +82,7 @@ Support
 9
 supporters
 See timeline
-362
+361
 days left to get 1K supporters
 Creator
 :
@@ -108,7 +108,7 @@ Support
 9
 supporters
 See timeline
-362
+361
 days left to get 1K supporters
 Creator
 :
@@ -169,19 +169,19 @@ Sign in
 Related product ideas
 COOPER M LL
 Reggie's Golden Gate Bridge.
-75
+76
 18
-55 days
+54 days
 Dark Lord of Bricks
 Lego Prague Through the Seasons
-891
+892
 35
 301 days
 brickclub
 Sydney Harbour Bridge
 207
 26
-359 days
+358 days
 PiuPiu_u
 The London Taxi
 579
