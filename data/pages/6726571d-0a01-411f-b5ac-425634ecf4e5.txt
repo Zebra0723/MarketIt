@@ -1,10 +1,10 @@
 # Snapshot of https://ideas.lego.com/product-ideas/6726571d-0a01-411f-b5ac-425634ecf4e5
-read at 2027-01-02T00:46:56+00:00
+read at 2027-01-02T07:51:16+00:00
 
 title: The Golden Gate Bridge | LEGO® Ideas
 description: This is the Golden Gate Bridge - an iconic landmark in the sunny state of California. This model, almost 4000 pieces, is my LEGO representation of such an amazi…
 
-stats used: {'supporters': 384, 'days_left': 357, 'creator': 'ZEBRASARECOOL', 'source': 'AI', 'next_goal': 500, 'updated_at': '2027-01-01T18:57:02+00:00'}
+stats used: {'supporters': 384, 'days_left': 357, 'creator': 'ZEBRASARECOOL', 'source': 'page data', 'next_goal': 500, 'updated_at': '2027-01-02T00:46:56+00:00'}
 
 ## images
 https://ideascdn.lego.com/media/generate/lego_ci/cb2202fe-9c7e-4a98-812e-8dd5ddcdd590/original:0:0/webp
@@ -51,7 +51,7 @@ https://ideas.lego.com/build/images/blank-aev7vQVR.png
 "supportCount":384,"supportEndingAt":"2027-12-25T11:27:05.445219Z","supporterMessage":"Thank you for supporting the Gold
 "supportEndingAt":"2027-12-25T11:27:05.445219Z","supporterMessage":"Thank you for supporting the Golden Gate Bridge! Be 
 "supporterMessage":"Thank you for supporting the Golden Gate Bridge! Be sure to tell your friends to support too.","tags
-"supportInlineEnabled":true,"_sentryTraceData":"54d8bdf9b5584a08bd76e4b998107d20-a927c2a29abe004f-1","_sentryBaggage":"s
+"supportInlineEnabled":true,"_sentryTraceData":"ca2cee251508fdae08fb31aff0c357da-4c74e3aa03146e06-1","_sentryBaggage":"s
 
 ## visible text (first 20,000 characters)
 The Golden Gate Bridge | LEGO® Ideas
@@ -172,19 +172,19 @@ Reggie's Golden Gate Bridge.
 92
 20
 50 days
-Dark Lord of Bricks
-Lego Prague Through the Seasons
-901
-35
-297 days
 brickclub
 Sydney Harbour Bridge
 207
 26
-355 days
+354 days
+Dark Lord of Bricks
+Lego Prague Through the Seasons
+901
+35
+296 days
 MattBrickMaster
 Ishtar Gate of Babylon
-759
+766
 66
 414 days
 Notifications
